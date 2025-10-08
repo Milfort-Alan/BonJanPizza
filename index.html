@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil - Pizza Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: white;">
+
+  <nav>
+    <div class="logo">Milfort <br>pizza🍕
+    </div>
+    <div class="burger" onclick="toggleMenu()">☰</div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Accueil</a>
+      <a href="pizza.html">Nos pizza</a>
+      <a href="maison.html">Maisons de Pizza</a>
+      <a href="commande.html">Commander</a>
+      <a href="loisir.html">Loisirs🍕</a>
+    </div>
+  </nav>
+  
+  
+
+</div>
+  <!-- HEADER AVEC CARROUSEL -->
+  <header>
+    <div class="carousel" id="carousel">
+      <img src="pizza1.jpg" alt="Pizza Bannière">
+      <img src="pizza2.jpg" alt="Pizza Bannière 2">
+      <img src="pizza3.jpg" alt="Pizza Bannière 3">
+    </div>
+    <h1>Bienvenue chez Milfort Pizza 🍕</h1>
+  </header>
+
+  <section id="menu" class="section">
+    <h2>Notre Menu</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <img src="pizza1X.jpg" alt="Pizza Margherita">
+        <h3>Margherita</h3>
+        <p>Tomate, mozzarella, basilic frais.</p>
+        
+      </div>
+      <div class="card">
+        <img src="pizza2X.jpg" alt="Pizza Pepperoni">
+        <h3>Pepperoni</h3>
+        <p>Tomate, mozzarella, pepperoni croustillant.</p>
+        
+      </div>
+      <div class="card">
+        <img src="pizza3X.jpg" alt="Pizza Veggie">
+        <h3>Végétarienne</h3>
+        <p>Tomate, poivrons, champignons, olives.</p>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>À propos de nous</h2>
+    <p>
+      Bella Italia est une pizzeria familiale située au cœur de la ville.  
+      Nous utilisons des ingrédients frais et locaux pour préparer les meilleures pizzas au feu de bois.
+    </p>
+  </section>
+
+  <section  class="section contact">
+    <h2>Contactez-nous</h2>
+    <p>Téléphone : +509 1234 5678</p>
+    <p>Email : contact@bellaitalia.com</p>
+    <p>Adresse : Rue de la Pizza, Port-au-Prince</p>
+  </section>
+
+  <footer>
+    <p>©️ 2025 Bella Italia - Tous droits réservés.</p>
+  </footer>
+
+  <script>
+    // Carrousel automatique
+    const carousel = document.getElementById("carousel");
+    let index = 0;
+
+    function slideCarousel() {
+      index++;
+      if (index >= carousel.children.length) {
+        index = 0;
+      }
+      carousel.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    setInterval(slideCarousel, 4000); // Change toutes les 4 secondes
+
+    function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  navLinks.classList.toggle('show');
+}
+  </script>
+
+
+</body>
+</html>

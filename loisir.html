@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Loisirs</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+      background-image: url("https://images.unsplash.com/photo-1579751626657-72bc17010498?q=80&w=1569&auto=format&fit=crop&ixlib");
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    @media (min-width: 768px) {
+      .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Loisirs</h1>
+  <main>
+    <p>Regardez Lionel Messi en action dans ses plus grands moments :</p>
+
+    <div class="video-grid">
+     
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/rP46NbRG2iM" allowfullscreen></iframe>
+      </div>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/H55gEzqAtHo" allowfullscreen></iframe>
+      </div>
+      
+    </div>
+  </main>
+</body>
+</html>

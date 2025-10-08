@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Commander une Pizza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url('https://images.unsplash.com/photo-1579751626657-72bc17010498?q=80&w=1569&auto=format&fit=crop&ixlib')">
+ 
+    <h1>Formulaire de Commande</h1>
+  <main>
+    <form>
+      <fieldset>
+        <legend>Choix de la pizza</legend>
+        <label>Type : <input type="text" name="type" required></label><br>
+        <label>Taille :
+          <select name="taille">
+            <option>Petite</option>
+            <option>Moyenne</option>
+            <option>Grande</option>
+          </select>
+        </label><br>
+        <label>Ingrédients supplémentaires : <input type="text" name="extras"></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Informations personnelles</legend>
+        <label>Nom : <input type="text" name="nom" required></label><br>
+        <label>Téléphone : <input type="tel" name="tel" required></label><br>
+        <label>Adresse : <input type="text" name="adresse"></label><br>
+        <label>Email : <input type="email" name="email" required></label>
+      </fieldset>
+
+      <button type="submit">Commander</button>
+    </form>
+
+</body>
+</html>
